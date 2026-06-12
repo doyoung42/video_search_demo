@@ -1,0 +1,8 @@
+opencv-python>=4.8
+numpy>=1.24
+scipy>=1.11
+faiss-cpu>=1.7
+torch>=2.0
+pyyaml>=6.0
+git+https://github.com/openai/CLIP.git
+pytest>=7.4

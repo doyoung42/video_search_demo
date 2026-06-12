@@ -1,0 +1,26 @@
+video_dir: data/videos
+word_bag_path: data/word_bag.json
+db_dir: data/indexes
+indexed_videos:
+  data/videos/movie.mp4:
+    indexed_at: '2026-06-12T22:47:44'
+    segment_count: 596
+  data/videos/tears_of_steel_720p.mov:
+    indexed_at: '2026-06-12T22:49:04'
+    segment_count: 734
+  data/videos/trailer.mp4:
+    indexed_at: '2026-06-12T22:49:09'
+    segment_count: 52
+last_indexed: '2026-06-12T22:49:09'
+index:
+  fps: 1.0
+  window_sec: 2.0
+  stride_sec: 1.0
+  top_k_words: 5
+search:
+  threshold: 0.15
+  gap_sec: 1.0
+  top_k: 5
+  weight_semantic: 0.4
+  weight_keyword: 0.2
+  weight_quality: 0.4

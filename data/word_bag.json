@@ -1,0 +1,39 @@
+{
+  "quality": [
+    "blurry",
+    "sharp",
+    "noisy",
+    "grainy",
+    "low light",
+    "dark",
+    "overexposed",
+    "underexposed",
+    "low contrast",
+    "high contrast",
+    "washed out",
+    "color banding",
+    "posterized",
+    "blocky",
+    "compression artifact",
+    "ringing artifact",
+    "saturated",
+    "desaturated",
+    "color cast",
+    "flickering"
+  ],
+  "scene": [
+    "face",
+    "text",
+    "subtitles",
+    "screen recording",
+    "animation",
+    "night scene",
+    "indoor",
+    "outdoor",
+    "sky",
+    "water",
+    "crowd",
+    "fast motion",
+    "camera shake"
+  ]
+}
